@@ -1,0 +1,28 @@
+SAMADHANAM Desk — CAG Help Desk Portal Query Management Portal
+================================================================
+
+Developed by : CoEFA (Centre of Excellence in Financial Auditing), Hyderabad
+Developer    : Prateek Yadav, CoEFA Hyderabad
+Owner        : Comptroller & Auditor General of India (CoEFA Hyderabad)
+
+Copyright (c) 2026 Comptroller & Auditor General of India / CoEFA Hyderabad.
+All rights reserved.
+
+COPYRIGHT POLICY
+----------------
+This software, including its source code, design, user interface, database
+schema and all associated assets, is the property of the Comptroller & Auditor
+General of India and CoEFA Hyderabad. It is developed for internal official use
+within the Indian Audit & Accounts Department (IA&AD).
+
+1. The software is provided for official use by authorised personnel only.
+2. Unauthorised copying, redistribution, publication, modification, reverse
+   engineering, or commercial use of any part of this software, in whole or in
+   part, without the prior written permission of CoEFA Hyderabad, is strictly
+   prohibited.
+3. The CAG emblem and the SAMADHANAM Desk logo are used under the authority of the
+   Comptroller & Auditor General of India and must not be reused separately.
+4. This notice must be retained in all copies or substantial portions of the
+   software.
+
+For permissions and queries, contact CoEFA Hyderabad.

@@ -1,0 +1,37 @@
+{
+  "name": "samadhanam-backend-mysql",
+  "version": "1.0.0",
+  "description": "SAMADHANAM - CAG Help Desk Portal - Backend API (MySQL)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "setup": "node src/config/setup.js",
+    "seed": "node src/config/seed.js",
+    "seed-dummy": "node src/config/seed-dummy.js",
+    "seed-tickets": "node src/config/seed-tickets.js",
+    "seed-tickets:clear": "node src/config/seed-tickets.js clear",
+    "update-offices": "node src/config/update-office-list.js",
+    "migrate-attachments": "node src/config/migrate-attachments.js",
+    "migrate": "node src/config/migrate-rbac.js && node src/config/migrate-rbac-v2.js && node src/config/migrate-rbac-v3.js && node src/config/migrate-hq-role.js && node src/config/migrate-otp.js && node src/config/migrate-timeline.js && node src/config/migrate-comments.js && node src/config/migrate-content-pages.js && node src/config/migrate-form.js && node src/config/migrate-office.js && node src/config/migrate-lms.js && node src/config/migrate-lms-links.js && node src/config/migrate-help.js && node src/config/migrate-not-relevant-status.js && node src/config/migrate-reopen-requests.js && node src/config/migrate-reopen-followup.js && node src/config/migrate-site-settings.js && node src/config/migrate-notifications.js && node src/config/migrate-rbac-v4.js && node src/config/migrate-rbac-v5.js && node src/config/migrate-widen-status.js && node src/config/migrate-attachments.js",
+    "setup-all": "npm run setup && npm run migrate && npm run seed"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^4.18.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.2.0",
+    "mysql2": "^3.22.5",
+    "nodemailer": "^9.0.3"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
